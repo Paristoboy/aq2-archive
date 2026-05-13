@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+
+*.db
+*.dm2
+*.zip
+*.rar
+*.7z
+
+processed_full/
+outputs_full/
+demos/

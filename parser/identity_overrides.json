@@ -1,0 +1,14 @@
+{
+  "aliases": {
+    "xept": "xeqt",
+    "XepT": "xeqt"
+  },
+
+  "remove_players": [
+    "[DEAD]lloni"
+  ],
+
+  "remove_clans": [
+    "DEAD"
+  ]
+}
